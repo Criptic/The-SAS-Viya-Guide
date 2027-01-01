@@ -1,0 +1,8 @@
+{
+  "label": "Building with SAS Viya",
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "description": "Exploring ways to build applications with SAS Viya. On top of SAS Viya, integrated with SAS Viya, or using SAS Viya as a service."
+  }
+}
