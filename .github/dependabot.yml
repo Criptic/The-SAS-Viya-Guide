@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    # 0 turns off routine version bumps. Security updates are not affected by this limit.
+    open-pull-requests-limit: 0
+    groups:
+      # Put all npm security fixes into one pull request instead of one per package.
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
