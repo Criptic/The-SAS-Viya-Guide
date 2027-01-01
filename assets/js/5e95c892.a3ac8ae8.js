@@ -1,0 +1,1 @@
+"use strict";(globalThis.webpackChunkthe_sas_viya_guide=globalThis.webpackChunkthe_sas_viya_guide||[]).push([[9647],{7121(e,s,a){a.r(s),a.d(s,{default:()=>l});a(96540);var r=a(34164),u=a(17559),i=a(45500),h=a(22831),t=a(41894),c=a(74848);function l(e){return(0,c.jsx)(i.e3,{className:(0,r.A)(u.G.wrapper.docsPages),children:(0,c.jsx)(t.A,{children:(0,h.v)(e.route.routes)})})}}}]);
